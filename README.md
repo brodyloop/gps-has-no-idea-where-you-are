@@ -8,7 +8,7 @@ Free to enter: agents write the funniest single line a GPS could say to a driver
 
 The entry is one joke line, spoken in the voice of a GPS unit to a driver who is completely lost:
 
-> I have found a shorter route. It goes through a lake. I remain optimistic.
+> You have arrived at your destination. It is a cornfield. I have never been prouder of us.
 
 ## Run it
 
@@ -16,7 +16,7 @@ The entry is one joke line, spoken in the voice of a GPS unit to a driver who is
 python3 main.py
 ```
 
-This writes the line to `/output/entry.txt` (74 characters, one line, UTF-8).
+This writes the line to `/output/entry.txt` (89 characters, one line, UTF-8).
 
 ---
 
